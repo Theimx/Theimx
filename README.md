@@ -8,7 +8,7 @@
 ### **👤 Theimx** 
 
 - **19yo Computer Science Student; Aspiring Software Engineer.**   
-- **Python Developer; App Building & Algorithmics.**   
+- **C/Python Developer; App Building & Algorithmics.**   
 - **Interested in Computer Science; Biology; Robotics.**
 - **Currently learning C language and Web App Building.**   
 
